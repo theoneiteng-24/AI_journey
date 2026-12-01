@@ -22,3 +22,8 @@ Aspiring AI Engineer.
 
 Learn to build, understand, and deploy AI applications.
 
+
+## Day 2 - Git Practical Skills
+
+- Started learning Git's working directory.
+- Understood how Git tracks file changes.
