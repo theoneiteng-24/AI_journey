@@ -5,4 +5,4 @@ My goal is to become an AI Engineer.
 My name is EPV.
 I am building my foundation in AI Engineering.
 
-I am mastering Git step by step.
+I am mastering Git step by step
