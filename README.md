@@ -27,3 +27,5 @@ Learn to build, understand, and deploy AI applications.
 
 - Started learning Git's working directory.
 - Understood how Git tracks file changes.
+
+Day 3: Learning Git Diff.
