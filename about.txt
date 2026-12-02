@@ -1,3 +1,6 @@
 My name is Pranav.
 I am learning Git and GitHub.
 My goal is to become an AI Engineer.
+
+My name is EPV.
+I am building my foundation in AI Engineering.
